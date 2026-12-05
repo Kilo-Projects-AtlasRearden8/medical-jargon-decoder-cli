@@ -1,22 +1,24 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.egg-info/
-*.egg
-dist/
-build/
-.eggs/
-
-# pytest
-.pytest_cache/
-.coverage
-htmlcov/
-
-# venv
-.venv/
-venv/
-.env
 
 # OS
+# Python
+# pytest
+# venv
+*$py.class
+*.egg
+*.egg-info/
+*.py[cod]
+*.pyc
 .DS_Store
+.coverage
+.eggs/
+.env
+.env.*
+.pytest_cache/
+.venv/
+__pycache__/
+build/
+dist/
+dist/*.tmp
+htmlcov/
+node_modules/
+venv/
