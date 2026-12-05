@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jargon-decoder"
+version = "0.1.0"
+description = "Rewrites doctors' notes and after-visit summaries into plain English using a local OpenAI-compatible LLM (default Ollama). Education only — never medical advice."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Asdale Dynamics, LLC"}]
+keywords = ["ollama", "llm", "plain-english", "health-literacy", "cli"]
+
+[project.scripts]
+jargon-decoder = "decoder_cli.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["decoder_cli*"]
